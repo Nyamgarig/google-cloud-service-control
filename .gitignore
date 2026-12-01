@@ -1,0 +1,29 @@
+# Compiled executables
+/null_pointer
+/null_asan
+/fixed_pointer
+/fixed_asan
+/feature_flag
+/crash_loop
+/crash_loop_fixed
+/retry_simulation
+
+# Object files
+*.o
+*.out
+
+# Core dumps
+core
+core.*
+*.core
+
+# Temporary files
+*.tmp
+*.swp
+*~
+
+# Python cache
+__pycache__/
+
+# Virtual environment
+.venv/

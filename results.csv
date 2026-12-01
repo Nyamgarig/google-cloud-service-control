@@ -1,0 +1,195 @@
+Strategy,Time,Requests,Success,Failed,Recovered
+Immediate Retry,0,100,10,90,10
+Immediate Retry,1,90,10,80,20
+Immediate Retry,2,80,10,70,30
+Immediate Retry,3,70,10,60,40
+Immediate Retry,4,60,10,50,50
+Immediate Retry,5,50,10,40,60
+Immediate Retry,6,40,10,30,70
+Immediate Retry,7,30,10,20,80
+Immediate Retry,8,20,10,10,90
+Immediate Retry,9,10,10,0,100
+Exponential Backoff,0,100,10,90,10
+Exponential Backoff,1,90,10,80,20
+Exponential Backoff,2,0,0,0,20
+Exponential Backoff,3,80,10,70,30
+Exponential Backoff,4,0,0,0,30
+Exponential Backoff,5,0,0,0,30
+Exponential Backoff,6,0,0,0,30
+Exponential Backoff,7,70,10,60,40
+Exponential Backoff,8,0,0,0,40
+Exponential Backoff,9,0,0,0,40
+Exponential Backoff,10,0,0,0,40
+Exponential Backoff,11,0,0,0,40
+Exponential Backoff,12,0,0,0,40
+Exponential Backoff,13,0,0,0,40
+Exponential Backoff,14,0,0,0,40
+Exponential Backoff,15,60,10,50,50
+Exponential Backoff,16,0,0,0,50
+Exponential Backoff,17,0,0,0,50
+Exponential Backoff,18,0,0,0,50
+Exponential Backoff,19,0,0,0,50
+Exponential Backoff,20,0,0,0,50
+Exponential Backoff,21,0,0,0,50
+Exponential Backoff,22,0,0,0,50
+Exponential Backoff,23,0,0,0,50
+Exponential Backoff,24,0,0,0,50
+Exponential Backoff,25,0,0,0,50
+Exponential Backoff,26,0,0,0,50
+Exponential Backoff,27,0,0,0,50
+Exponential Backoff,28,0,0,0,50
+Exponential Backoff,29,0,0,0,50
+Exponential Backoff,30,0,0,0,50
+Exponential Backoff,31,50,10,40,60
+Exponential Backoff,32,0,0,0,60
+Exponential Backoff,33,0,0,0,60
+Exponential Backoff,34,0,0,0,60
+Exponential Backoff,35,0,0,0,60
+Exponential Backoff,36,0,0,0,60
+Exponential Backoff,37,0,0,0,60
+Exponential Backoff,38,0,0,0,60
+Exponential Backoff,39,0,0,0,60
+Exponential Backoff,40,0,0,0,60
+Exponential Backoff,41,0,0,0,60
+Exponential Backoff,42,0,0,0,60
+Exponential Backoff,43,0,0,0,60
+Exponential Backoff,44,0,0,0,60
+Exponential Backoff,45,0,0,0,60
+Exponential Backoff,46,0,0,0,60
+Exponential Backoff,47,0,0,0,60
+Exponential Backoff,48,0,0,0,60
+Exponential Backoff,49,0,0,0,60
+Exponential Backoff,50,0,0,0,60
+Exponential Backoff,51,0,0,0,60
+Exponential Backoff,52,0,0,0,60
+Exponential Backoff,53,0,0,0,60
+Exponential Backoff,54,0,0,0,60
+Exponential Backoff,55,0,0,0,60
+Exponential Backoff,56,0,0,0,60
+Exponential Backoff,57,0,0,0,60
+Exponential Backoff,58,0,0,0,60
+Exponential Backoff,59,0,0,0,60
+Exponential Backoff,60,0,0,0,60
+Exponential Backoff,61,0,0,0,60
+Exponential Backoff,62,0,0,0,60
+Exponential Backoff,63,40,10,30,70
+Exponential Backoff,64,0,0,0,70
+Exponential Backoff,65,0,0,0,70
+Exponential Backoff,66,0,0,0,70
+Exponential Backoff,67,0,0,0,70
+Exponential Backoff,68,0,0,0,70
+Exponential Backoff,69,0,0,0,70
+Exponential Backoff,70,0,0,0,70
+Exponential Backoff,71,0,0,0,70
+Exponential Backoff,72,0,0,0,70
+Exponential Backoff,73,0,0,0,70
+Exponential Backoff,74,0,0,0,70
+Exponential Backoff,75,0,0,0,70
+Exponential Backoff,76,0,0,0,70
+Exponential Backoff,77,0,0,0,70
+Exponential Backoff,78,0,0,0,70
+Exponential Backoff,79,0,0,0,70
+Exponential Backoff,80,0,0,0,70
+Exponential Backoff,81,0,0,0,70
+Exponential Backoff,82,0,0,0,70
+Exponential Backoff,83,0,0,0,70
+Exponential Backoff,84,0,0,0,70
+Exponential Backoff,85,0,0,0,70
+Exponential Backoff,86,0,0,0,70
+Exponential Backoff,87,0,0,0,70
+Exponential Backoff,88,0,0,0,70
+Exponential Backoff,89,0,0,0,70
+Exponential Backoff,90,0,0,0,70
+Exponential Backoff,91,0,0,0,70
+Exponential Backoff,92,0,0,0,70
+Exponential Backoff,93,0,0,0,70
+Exponential Backoff,94,0,0,0,70
+Exponential Backoff,95,30,10,20,80
+Exponential Backoff,96,0,0,0,80
+Exponential Backoff,97,0,0,0,80
+Exponential Backoff,98,0,0,0,80
+Exponential Backoff,99,0,0,0,80
+Exponential Backoff,100,0,0,0,80
+Exponential Backoff,101,0,0,0,80
+Exponential Backoff,102,0,0,0,80
+Exponential Backoff,103,0,0,0,80
+Exponential Backoff,104,0,0,0,80
+Exponential Backoff,105,0,0,0,80
+Exponential Backoff,106,0,0,0,80
+Exponential Backoff,107,0,0,0,80
+Exponential Backoff,108,0,0,0,80
+Exponential Backoff,109,0,0,0,80
+Exponential Backoff,110,0,0,0,80
+Exponential Backoff,111,0,0,0,80
+Exponential Backoff,112,0,0,0,80
+Exponential Backoff,113,0,0,0,80
+Exponential Backoff,114,0,0,0,80
+Exponential Backoff,115,0,0,0,80
+Exponential Backoff,116,0,0,0,80
+Exponential Backoff,117,0,0,0,80
+Exponential Backoff,118,0,0,0,80
+Exponential Backoff,119,0,0,0,80
+Exponential Backoff,120,0,0,0,80
+Exponential Backoff,121,0,0,0,80
+Exponential Backoff,122,0,0,0,80
+Exponential Backoff,123,0,0,0,80
+Exponential Backoff,124,0,0,0,80
+Exponential Backoff,125,0,0,0,80
+Exponential Backoff,126,0,0,0,80
+Exponential Backoff,127,20,10,10,90
+Exponential Backoff,128,0,0,0,90
+Exponential Backoff,129,0,0,0,90
+Exponential Backoff,130,0,0,0,90
+Exponential Backoff,131,0,0,0,90
+Exponential Backoff,132,0,0,0,90
+Exponential Backoff,133,0,0,0,90
+Exponential Backoff,134,0,0,0,90
+Exponential Backoff,135,0,0,0,90
+Exponential Backoff,136,0,0,0,90
+Exponential Backoff,137,0,0,0,90
+Exponential Backoff,138,0,0,0,90
+Exponential Backoff,139,0,0,0,90
+Exponential Backoff,140,0,0,0,90
+Exponential Backoff,141,0,0,0,90
+Exponential Backoff,142,0,0,0,90
+Exponential Backoff,143,0,0,0,90
+Exponential Backoff,144,0,0,0,90
+Exponential Backoff,145,0,0,0,90
+Exponential Backoff,146,0,0,0,90
+Exponential Backoff,147,0,0,0,90
+Exponential Backoff,148,0,0,0,90
+Exponential Backoff,149,0,0,0,90
+Exponential Backoff,150,0,0,0,90
+Exponential Backoff,151,0,0,0,90
+Exponential Backoff,152,0,0,0,90
+Exponential Backoff,153,0,0,0,90
+Exponential Backoff,154,0,0,0,90
+Exponential Backoff,155,0,0,0,90
+Exponential Backoff,156,0,0,0,90
+Exponential Backoff,157,0,0,0,90
+Exponential Backoff,158,0,0,0,90
+Exponential Backoff,159,10,10,0,100
+Exponential Backoff + Jitter,0,100,10,90,10
+Exponential Backoff + Jitter,1,90,10,80,20
+Exponential Backoff + Jitter,2,39,10,29,30
+Exponential Backoff + Jitter,3,45,10,35,40
+Exponential Backoff + Jitter,4,20,10,10,50
+Exponential Backoff + Jitter,5,11,10,1,60
+Exponential Backoff + Jitter,6,21,10,11,70
+Exponential Backoff + Jitter,7,11,10,1,80
+Exponential Backoff + Jitter,8,7,7,0,87
+Exponential Backoff + Jitter,9,2,2,0,89
+Exponential Backoff + Jitter,10,2,2,0,91
+Exponential Backoff + Jitter,11,5,5,0,96
+Exponential Backoff + Jitter,12,1,1,0,97
+Exponential Backoff + Jitter,13,1,1,0,98
+Exponential Backoff + Jitter,14,1,1,0,99
+Exponential Backoff + Jitter,15,0,0,0,99
+Exponential Backoff + Jitter,16,0,0,0,99
+Exponential Backoff + Jitter,17,0,0,0,99
+Exponential Backoff + Jitter,18,0,0,0,99
+Exponential Backoff + Jitter,19,0,0,0,99
+Exponential Backoff + Jitter,20,0,0,0,99
+Exponential Backoff + Jitter,21,0,0,0,99
+Exponential Backoff + Jitter,22,0,0,0,99
+Exponential Backoff + Jitter,23,1,1,0,100
