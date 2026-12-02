@@ -25,9 +25,9 @@ int main(void) {
 
     printf("Service Control started.\n");
 
-    Policy valid_policy = {1000};
-    Policy *policy = &valid_policy;
-
+   // Policy valid_policy = {1000};
+    Policy *policy = NULL;
+   
     printf("Policy received from database.\n");
 
     if (check_quota(policy)) {
